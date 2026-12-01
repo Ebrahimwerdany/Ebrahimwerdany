@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ebrahim Werdany
 
-<!--
-**Ebrahimwerdany/Ebrahimwerdany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter developer and accounting graduate based in Riyadh, Saudi Arabia.
 
-Here are some ideas to get you started:
+I build mobile apps with Flutter, Dart and Firebase, and I'm building **Takween**, a software studio for mobile apps, SaaS, ERP systems, e-commerce stores and websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **AutoSwift** - a car marketplace mobile app (Flutter, Firebase Auth, Cloud Firestore, Firebase Storage)
+- **Takween website** - the studio's site, plain HTML/CSS, live at [takween-com.surge.sh](https://takween-com.surge.sh)
+- **Madaar Game** - an orbital puzzle game built with Flutter and Flame (work in progress)
+
+## Skills
+
+Flutter · Dart · Firebase · Git · Accounting (B.Sc., 2023)
+
+## Find me
+
+- Website: [takween-com.surge.sh](https://takween-com.surge.sh)
+- Email: ebrahim.werdany2222@gmail.com
